@@ -13,7 +13,7 @@ Who is it for?
 Uwazi was designed to address the needs of human rights organisations. Human rights NGOs, National Human Rights Institutions, Universities, Journalists, Courts, and others working with large document collections can also benefit from Uwazi’s user friendly features. 
 More information: https://www.uwazi.io/
 
-***History of Uwazi***
+**History of Uwazi**
 In 2010, HURIDOCS partnered with the Institute for Human Rights and Development in Africa (IHRDA) to develop the African Case Law Analyser. This website greatly improves access to human rights case law of African human rights regional bodies. The African Case Law Analyser addressed an enormous problem that we see in many regions – that access to human rights jurisprudence is almost impossible to obtain, hindering the work of human rights defenders, journalists and lawyers. In 2017, HURIDOCS and the Center for Justice and International Law (CEJIL)  launched SUMMA - a Case Law Analyser for the Americas, to provide access to the Inter-American Court and Commission cases. 
 
 After building two Case Law Analysers, HURIDOCS decided to invest in building an open source platform to allow any human rights project to organise and publish its own document collections. Through consultations with human rights organisations, we learned that document collections are not helpful unless they can be connected to a bigger narrative: case documents need to be connected to judgement documents, judgement documents needs to be connected to judges, and so on. All of this information needs to be organised, in order to be understood. HURIDOCS built Uwazi to address these needs. 
