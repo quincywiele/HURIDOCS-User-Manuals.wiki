@@ -16,6 +16,7 @@ Click on Account
 
 **Recover Your Password**
 If you forget your password, you can simply click 'forgot password' and follow the steps;
+
 ![](https://user-images.githubusercontent.com/56067374/72874751-019ce380-3cf3-11ea-812f-c0d23e464694.png)
 
 
@@ -26,6 +27,7 @@ If you work in collaboration with other people, Uwazi allows you to create users
 
 As you can notice, you do not need to create visitors. This is the basic role when anyone visits your collection!
 But if you want to allow some people to perform specific actions into your collection, you can create Users that will allow them login the same way you login into your admin account.
+
 To create a new user, you need to go to Settings and click on the Users section. It will appear a list with all current users inside your collection. You will be able to create new ones, edit or delete them if necessary.
 A user has three fields to be completed:
 1. Username
@@ -41,24 +43,37 @@ If you are using a local IP, then use something like http://192.168.xx.yy/settin
 
 ***Manage user permissions*** 
 Any visitor to an Uwazi instance is able to:
-View all the documents, entities, properties, connections, etc in Uwazi (but cannot edit, create, or delete anything)
-User the search and filter functionalities
+* View all the documents, entities, properties, connections, etc in Uwazi (but cannot edit, create, or delete anything)
+* User the search and filter functionalities
+
 A user with the role of editor is able to:
-Do all the things that a visitor can do
-Upload documents and create entities
-Delete documents and entities
-Organize the collection, including: apply properties, create connections and references, create a table of contents
-Add/edit translations
+* Do all the things that a visitor can do
+* Upload documents and create entities
+* Delete documents and entities
+* Organize the collection, including: apply properties, create connections and references, create a table of contents
+* Add/edit translations
+
 A user with the role of administrator is able to:
-Do all the things that an editor can do
-Manage settings
-Configure the information architecture, including: create document and entity types/templates, create dictionaries, name connections
-Configure filters
-Add and delete users
-Edit your site information
-Change the name of your collection
+
+* Do all the things that an editor can do
+* Manage settings
+* Configure the information architecture, including: create document and entity types/templates, create dictionaries, name connections
+* Configure filters
+* Add and delete users
+* Edit your site information
+
+**Change the name of your collection**
+
+If you would like to change the name of your collection; 
+
 Click on “settings”
+
+![](https://raw.githubusercontent.com/huridocs/uwazi-assets/master/wiki/screenshots/settings_link.jpg)
+
 Click on “collection”
+
+![](https://raw.githubusercontent.com/huridocs/uwazi-assets/master/wiki/screenshots/collection.jpg)
+
 Change the name of your collection
 Save
 
