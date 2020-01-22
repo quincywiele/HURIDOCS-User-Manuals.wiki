@@ -7,6 +7,7 @@ To edit account information like:
 * Log-out
 
 Click on settings
+![](https://github.com/quincywiele/HURIDOCS-User-Manuals/blob/master/settings_link.jpg)
 Click on Account 
 
 
