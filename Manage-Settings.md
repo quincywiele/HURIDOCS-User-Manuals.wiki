@@ -7,9 +7,16 @@ To edit account information like:
 * Log-out
 
 Click on settings
+
 ![](https://github.com/quincywiele/HURIDOCS-User-Manuals/blob/master/settings_link.jpg)
+
 Click on Account 
+
 ![](https://raw.githubusercontent.com/huridocs/uwazi-assets/master/wiki/screenshots/account.jpg)
+
+**Recover Your Password**
+If you forget your password, you can simply click 'forgot password' and follow the steps;
+![](https://user-images.githubusercontent.com/56067374/72874751-019ce380-3cf3-11ea-812f-c0d23e464694.png)
 
 
 **Enable two-factor authentication**
