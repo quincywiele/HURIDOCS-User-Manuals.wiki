@@ -9,6 +9,7 @@ To edit account information like:
 Click on settings
 ![](https://github.com/quincywiele/HURIDOCS-User-Manuals/blob/master/settings_link.jpg)
 Click on Account 
+![](https://raw.githubusercontent.com/huridocs/uwazi-assets/master/wiki/screenshots/account.jpg)
 
 
 **Enable two-factor authentication**
