@@ -1,7 +1,7 @@
 **Import documents into Uwazi**
 Uwazi currently only supports uploading PDF text. By only using PDF, Uwazi is able to carry out numerous functions on the document like conducting full text search, create a table of contents, text references and other functions.
 
-Other text formats like .doc, .txt, .odt, .jpg can be included in your document collection as an attachment to your PDF document. This can help you archive the original document. 
+Other text formats like ._doc, .txt, .odt, .jpg_ can be included in your document collection as an attachment to your PDF document. This can help you archive the original document. 
 
 You can convert any Uwazi entity into a PDF by uploading a “main file”.
 
