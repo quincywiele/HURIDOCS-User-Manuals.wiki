@@ -42,6 +42,7 @@ Example:
 `{media} (https://player.vimeo.com/video/67430069)`
 
 Video embeddings are displayable and fully functional in library cards, side panel and full width view:
+
 ![](https://github.com/quincywiele/HURIDOCS-User-Manuals/blob/master/image44.png)
 
 
