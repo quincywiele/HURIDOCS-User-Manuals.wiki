@@ -29,8 +29,7 @@ In case the instance is planned to be in Arabic by default, the template and pro
 When you add a select or multi-select property to a type, you will see a field titled Thesauri in which you can select a Thesaurus or a Template that you have already created. See the section on create thesauri for more information on how to create these thesauri.
 
 
-Create relationship types
-Connections in Uwazi link two pieces of information in your collection. It could link a paragraph in one document to a separate document or a word to an entity. 
+
 
 To name your connections; 
 Click “settings”
