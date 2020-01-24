@@ -9,24 +9,7 @@ In the “library” segment of your Uwazi Interface, you will find your entire 
 
 ![](https://github.com/quincywiele/HURIDOCS-User-Manuals/blob/master/organize%202.png)
 
-Add/Edit properties on multiple documents or entities at once
-To help you save time, Uwazi enables the user to add properties to multiple documents at the same time. To do this;
-In the library, select the documents you want to edit by using your operating systems multi-select command
-    On Windows or LINUX, hold the CTRL key and click on the documents or entities you want to edit
-On a Mac, hold the Command Key and then click on the documents or entities you want to edit
 
-The files you have selected will appear on the right
-Click “Edit”
-Select the property values that you want to assign to these documents
-Click “Save” when finished
-
-Add an attachment
-If you would like to add an attachment to your document or entity, first
-Open or view the document or entity
-Open the sidebar by clicking on the graph icon
-Click on the attachment tab at the top of the sidebar
-Click “add”
-Select the file you want to attach from your computer
 Create a table of contents for your document
 Most documents have a predefined structure throughout their pages. With Uwazi, you will be able to replicate this by creating a table of contents that will allow users to quickly navigate through the document’s content. 
 You can also create your own table of content which will be most useful for your users. 
