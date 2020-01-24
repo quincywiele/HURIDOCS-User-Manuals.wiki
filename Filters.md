@@ -25,7 +25,7 @@ You can edit the default filters in your documents and entities by;
 
 These filters are presented to the users of your collection when no document or entity is selected. This option is best used when you want to apply relevant filters to several documents and entity types.
 
-**Configure Filters**
+**Configure Filters**- add pic
 To determine which types of documents and entities are going to be displayed atop the filtering options in the library;
 1. Click on "settings"
 2. Click on "Filters"
