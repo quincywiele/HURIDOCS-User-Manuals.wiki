@@ -10,22 +10,6 @@ In the “library” segment of your Uwazi Interface, you will find your entire 
 ![](https://github.com/quincywiele/HURIDOCS-User-Manuals/blob/master/organize%202.png)
 
 
-Apply properties
-Properties are an important way for users to;
-View important attributes at a glance (at the side bar) and
-Filter the collection to better understand and analyse the collection
-To apply a property to your document/entity, click edit and add in the relevant information in the property field
-Gif to add
-Add date property information
-To add a date property to your template so you know when it happened; 
-Click on “edit” on the document or entity
-In the date property, select a date or input the date using this format: MM/DD/YYYY e.g. Mar, 02, 2012. 
-
-
-
-
-
-
 Embed a Youtube video
 To embed a Youtube video as a property to your document or entity;
 Add a “Rich Text” property to your template. You may want to title this property Video
