@@ -13,6 +13,7 @@ A user has three fields to be completed:
 ![](https://github.com/quincywiele/HURIDOCS-User-Manuals/blob/master/Screenshot%20(88).png)
 
 We will send an email to that person with a link to set the user's password.
+
 Note: If you are hosting your own Uwazi or if you are accessing the instance as localhost, e.g. http://localhost:3000/settings to send the invitation, the email will be sent to the  address of the instance URL.
 
 If you have a proper domain, create the account from that url, for instance: http://yourdoumain.com/settings. This will send a 'yourdomain.com' URL.
