@@ -10,46 +10,6 @@ In the “library” segment of your Uwazi Interface, you will find your entire 
 ![](https://github.com/quincywiele/HURIDOCS-User-Manuals/blob/master/organize%202.png)
 
 
-Add video and audio content
-Uwazi supports several embedded and native media types including:
-YouTube, 
-FaceBook, 
-SoundCloud, 
-Streamable,
-Vidme, 
-Vimeo, 
-Wistia, 
-Twitch,
-DailyMotion, 
-mp3, 
-Mp4,
-wave, and others.
-
-To use this feature, add an image or media file to your documents and entities.
-
-
-You will notice several visualizations options are supported by Uwazi. They are:
-Hide label: if checked, it won’t display this field’s label in the Library Card
-Full width: will remove the margins to the card’s border, allowing for richer visuals
-Show in cards: media will be displayed in the Library Card
-Style
-“Fit”- which will show the entire media inside the container
-“Fill”- will attempt to fill the entire container with the media, 
-In a Card, selecting Fill will likely result in cropping.
-Uploading your own media files
-You can upload and display your own files directly into Uwazi. To do so,
-Add your file as an attachment to an entity,
-Copy the URL provided by Uwazi after the upload is completed
-Use the copied URL in the media or markdown field. 
-Embedding media into rich text fields
-To embed a media file into your Uwazi, add a rich field to a document or entity and use the following: {media} followed by the hyperlink of the video
-Example: 
-{media} (https://player.vimeo.com/video/67430069)
-
-Video embeddings are displayable and fully functional in library cards, side panel and full width view:
-Example
-
-
 Search within your collection
 A simple way to search documents or entities in your collection is using the Search box on the top left side of your screen.
 
