@@ -16,3 +16,15 @@ Here's the same file viewed in a spreadsheet program:
  |Man |Homme| Mann|
 |Woman |Femme|Frau|
 |Child|Enfant|Kind|
+
+**Importing data into an existing thesaurus**
+
+To import data from a thesaurus you have already created, first;
+1. go to " settings"
+2. click "thesauri"
+3. Select the thesaurus you want to add data to.
+4. At the bottom, you will see an import button
+
+When you click the button, you'll be prompted to select the csv button to import.
+ 
+
