@@ -27,62 +27,6 @@ In case the instance is planned to be in Arabic by default, the template and pro
 When you add a select or multi-select property to a type, you will see a field titled Thesauri in which you can select a Thesaurus or a Template that you have already created. See the section on create thesauri for more information on how to create these thesauri.
 
 
-
-
-
-****Create thesauri
-A thesaurus in Uwazi is a list of terms that you have referenced as properties when creating your entity types. 
-E.g: You may want to create a thesaurus for countries so you can refer to this list when you add the country property to your document template.  Using thesauri will make data entry and retrieval more precise, coherent and easy. 
-You can use the same thesauri across the templates by calling a thesaurus from a property, thus creating connections between different types of information by a common property. 
-To create a thesaurus;
-Click on “settings”
-Click on “thesauri” under the Metadata section
-
-click on “add thesaurus
-write the name of the thesaurus; e.g. Type of testimony
- Add some items to this thesauri like “testimony of victims” “testimony of family” etc. 
-click ‘save’ when finished. 
-
- 
-Nested options in thesauri
-For big thesauri, grouping values in groups makes information more accessible. In the thesauri creation interface, there is a "Create group" at the bottom action buttons and some controls to move items around:
-
- 
-Which gets render as a filter:
-
-
-Importing new thesauri from CSV files
-This feature allows you to import terminology lists in different languages from a CSV file into an Uwazi thesaurus. You can import data into a new or existing thesaurus.
- 
-
-Preparing the CSV file
-The CSV file should have a separate column for each language you want to import, the language should be used as the name of the column. Each row contains a term and its translations in different languages.
-Here's a sample CSV file viewed as plain text:
-Here's a sample CSV file viewed as plain text:
-English,French,German
-Man,Homme,Mann
-Woman,Femme,Frau
-Child,Enfant,Kind
- 
-Here's the same file viewed in a spreadsheet program:
-
-Importing data into an existing thesaurus
-To import data from a thesaurus you have already created, first;
-go to " settings"
-click "thesauri"
-Select the thesaurus you want to add data to.
-At the bottom, you will see an import button
-When you click the button, you'll be prompted to select the csv button to import.
- 
- 
- 
- 
- 
- 
- 
- 
-
-
 Create relationship types
 Connections in Uwazi link two pieces of information in your collection. It could link a paragraph in one document to a separate document or a word to an entity. 
 
