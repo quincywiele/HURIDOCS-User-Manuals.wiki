@@ -20,23 +20,23 @@ Templates are the foundation of your Uwazi platform as they allow you to attribu
 
 There will be two default properties: Title and Date Added. 
 
-Add new properties by dragging and dropping them into the designated area.
-Give the template a name.
-Click Save.
+4. Add new properties by dragging and dropping them into the designated area.
+5. Give the template a name.
+6. Click Save.
 
 Note:
 In case the instance is planned to be in Arabic by default, the template and properties should be created in latin characters then translated into Arabic, otherwise it is going to trigger a bug. Developers are working to fix it.
 When you add a select or multi-select property to a type, you will see a field titled Thesauri in which you can select a Thesaurus or a Template that you have already created. See the section on create thesauri for more information on how to create these thesauri.
 
+**To name your connections**; 
+1. Click “settings”
+2. Click on “relationship types” 
+3. Add the type of connections. Once you have named them, you can begin to create connections.
 
+![](https://github.com/quincywiele/HURIDOCS-User-Manuals/blob/master/Screenshot%20(120).png)
 
+**Connect properties in two different templates**
 
-To name your connections; 
-Click “settings”
-Click on “relationship types” 
-Add the type of connections. Once you have named them, you can begin to create connections.
-
-Connect properties in two different templates
 Uwazi uses a relationship field in templates. This has some clear advantages like
 The allowed targeted entities can be used to ensure only connections to one type of template can be made
 For example: We have a type “country” and we want to add that property to another type- a person. By specifying the select list “Country”, your users will only be able to use country for this field. 
