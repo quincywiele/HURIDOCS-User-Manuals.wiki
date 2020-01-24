@@ -16,6 +16,8 @@ Templates are the foundation of your Uwazi platform as they allow you to attribu
 2. Click on Templates in the Metadata section
 3. Click “add templates”
 
+![](https://github.com/quincywiele/HURIDOCS-User-Manuals/blob/master/119.png)
+
 There will be two default properties: Title and Date Added. 
 
 Add new properties by dragging and dropping them into the designated area.
