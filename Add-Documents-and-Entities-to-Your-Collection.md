@@ -46,10 +46,4 @@ Another feature is importing only thesauri as documented on https://github.com/h
 Different fields in Uwazi can be linked to the same thesaurus.
 For exceptional situations occurring in particular instances we seek to make “work arounds” rather than new features which take more time.
 
-Publish documents
-In order to publish your documents, there needs to be a template and some metadata assigned to it.
-Select the document you want to edit
-Make your edits in the Right Sidebar
-Click Save
 
-Once you have finished adding properties to your unpublished documents, you can choose to publish or unpublish a document by clicking on the “publish/unpublish” button:
