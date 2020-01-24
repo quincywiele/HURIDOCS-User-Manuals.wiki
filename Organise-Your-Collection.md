@@ -10,24 +10,6 @@ In the “library” segment of your Uwazi Interface, you will find your entire 
 ![](https://github.com/quincywiele/HURIDOCS-User-Manuals/blob/master/organize%202.png)
 
 
-Create a table of contents for your document
-Most documents have a predefined structure throughout their pages. With Uwazi, you will be able to replicate this by creating a table of contents that will allow users to quickly navigate through the document’s content. 
-You can also create your own table of content which will be most useful for your users. 
-
-To create your own Table of Content:
-Click on the document you want to add the table of content to
-Click on the “table of content” button
-
-
-Now, highlight the text you want to add to the table of content
-
-Three blue icons will appear. Choose “Add to Table of Content”
-You can add as many headings and subheadings to the table of content. 
-You can add indentations to your table of contents. Uwazi supports 6 levels of indentations, enabling you to have headings and subheadings. 
-Once you are done, click ‘save’ 
-The table of content will now be showing.  Users can click on the heading and they will be directed to the relevant segment
-
-
 Add video and audio content
 Uwazi supports several embedded and native media types including:
 YouTube, 
