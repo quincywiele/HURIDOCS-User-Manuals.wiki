@@ -46,16 +46,6 @@ Another feature is importing only thesauri as documented on https://github.com/h
 Different fields in Uwazi can be linked to the same thesaurus.
 For exceptional situations occurring in particular instances we seek to make “work arounds” rather than new features which take more time.
 
-**Upload supporting files to a document or entity**
-To share information with users, you may want to attach files to your document or entity. Your users will see the attached document when they read the document. 
-
-****To upload a file to your document or entity****:
-Select the file you want to supplement
-Select “add file” (* ensure that this is a file that will be accessible only for the current interface language)
-Select Add to all languages if you want this file to be displayed in all interface languages for this document/entity?? *Note: The option Add to multiple languages will only be available if your instance has more than one UI Language.
-Select what you would like to upload
-
-Visitors will see the attached files under the Downloads section under the Information tab.
 Publish documents
 In order to publish your documents, there needs to be a template and some metadata assigned to it.
 Select the document you want to edit
