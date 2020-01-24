@@ -73,32 +73,6 @@ Once you have finished adding properties to your unpublished documents, you can 
 
 
 
-**Create entities**
-In Uwazi, creating entities will enable you to create entities that include:
-* A specific person
-* A specific event
-* Courts
-* Cases 
-
-Before you create a new entity, make sure you have created your entity template already.
-
-****To create a new entity,****
-Click on the ‘upload’ button
-Give the entity a title, indicate the kind of entity and add other characteristics you want to include
-Click the Save button once you are finished. 
-
-
-Now you’re ready to start configuring Uwazi to organise your information! 
- 
-The first thing to do is create an entity template. Templates serve as “containers” for your information and they are based on your data model. 
-
-**** To create a template****; 
-click on settings
-Click on ‘templates’ under the Metadata section
-click on “add template”
-Each template needs “properties.” These properties represent a type of metadata that you want to capture and potentially analyse.
- There are 15 different properties for you to select from. 
- To see more information on creating a template, please visit: https://github.com/huridocs/uwazi/wiki/Create-templates
 
 **Configure filters**
 To determine which types of documents and entities are going to be displayed atop the filtering options in the library,
