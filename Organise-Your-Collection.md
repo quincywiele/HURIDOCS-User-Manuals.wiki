@@ -9,14 +9,6 @@ In the “library” segment of your Uwazi Interface, you will find your entire 
 
 ![](https://github.com/quincywiele/HURIDOCS-User-Manuals/blob/master/organize%202.png)
 
-
-Embed a Youtube video
-To embed a Youtube video as a property to your document or entity;
-Add a “Rich Text” property to your template. You may want to title this property Video
-Click “edit” on the document or entity you want to embed the video
-Get the Youtube URL by clicking on the “share” function and copying the URL
-In the Video Property, paste the URL of the video using this format: {youtube} URL of the video e.g. {youtube}(http://youtu.be/t9c9AWIo1la)
-
 Add/Edit properties on multiple documents or entities at once
 To help you save time, Uwazi enables the user to add properties to multiple documents at the same time. To do this;
 In the library, select the documents you want to edit by using your operating systems multi-select command
