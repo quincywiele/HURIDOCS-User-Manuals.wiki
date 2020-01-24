@@ -19,7 +19,7 @@ Users can toggle between using an AND operator for the filter or using the OR op
 **Default Filters**
  
 You can edit the default filters in your documents and entities by;
-1. Click on "settings"
+1. Click on "settings" - add pic
 2. Click on "Filters"
 3. Open the File you want to edit the filter. You will see “Default Filter”
 
