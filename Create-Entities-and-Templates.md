@@ -7,7 +7,8 @@ In Uwazi, creating entities will enable you to create entities that include:
 
 Before you create a new entity, make sure you have created your entity template already.
 
-****To Create a new entity; ****
+**To Create a New Entity **
+
 1. Click on "private document" at the top of your Uwazi interface
 
 ![](https://github.com/quincywiele/HURIDOCS-User-Manuals/blob/master/Screenshot%20(107).png)
