@@ -10,7 +10,8 @@ Before you create a new entity, make sure you have created your entity template 
 ****To Create a new entity; ****
 1. Click on "private document" at the top of your Uwazi interface
 
-![](https://cleen.uwazi.io/en/library/?q=(_types:!(%2759d259f4d841d62ab6858157%27),order:desc,sort:creationDate,types:!(%2759d259f4d841d62ab6858157%27)))
+![](https://github.com/quincywiele/HURIDOCS-User-Manuals/blob/master/Screenshot%20(107).png)
+
 2. Give the entity a title, indicate the kind of entity and add other characteristics you want to include
 3. Click the Save button once you are finished.
 
