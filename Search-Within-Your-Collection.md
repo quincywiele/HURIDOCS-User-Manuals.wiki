@@ -28,7 +28,7 @@ You can now search for specific info using wildcards, boolean search and query s
 * ~ for proximity searches. Ie: "the status"~5 will find anything having "the" and "status" within a distance of 5 words, such as "the procedural status", "the specific legal status".
 * AND, OR and NOT for boolean searches. Ie. "status AND women NOT Nicaragua" will match anything containing both the words status and women, and necessarily not containing the word Nicaragua.
 
-
+Please refer to ElasticSearch's the query string syntax page for more information on search options.
 
 
 
