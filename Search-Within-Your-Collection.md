@@ -16,9 +16,9 @@ It is also possible to search for a word or a phrase in a particular document. T
 2. Click on search text function and input what you are looking for
 3. You will see all the mentions of your search query listed in chronological order as they appear in the document.
 
-![](https://github.com/quincywiele/HURIDOCS-User-Manuals/blob/master/3.png)
-
 The results of your search will be displayed in chronological order as they appear in the document. You can click on the number under document content to take you to the correct segment of the text. 
+
+![](https://github.com/quincywiele/HURIDOCS-User-Manuals/blob/master/3.png)
 
 Click on a page number and you will see your search query highlighted in the body of the document.
 
